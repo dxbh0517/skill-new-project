@@ -1,0 +1,38 @@
+{
+  "name": "new-project",
+  "title": "New Project",
+  "tagline": "Start a project right on day one: folder, repo, hosting, data and links, from your profile.",
+  "category": "setup",
+  "version": "1.0.0",
+  "harnesses": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "t3-code"
+  ],
+  "requires": [
+    "git",
+    "node>=20",
+    "bash",
+    "gh or glab",
+    "hosting CLI (optional)"
+  ],
+  "works_with": [
+    "repo-create",
+    "hosting-link",
+    "data-provision",
+    "conventions-sync",
+    "project-doctor",
+    "conventions-profile",
+    "project-registry",
+    "environment-model",
+    "ship"
+  ],
+  "triggers": [
+    "start a new project",
+    "create a new app",
+    "scaffold a new repo",
+    "spin up a new product",
+    "new client site"
+  ]
+}

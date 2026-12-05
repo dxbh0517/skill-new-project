@@ -1,0 +1,22 @@
+{
+  "should_trigger": [
+    "start a new project called acme-notes, it's a product, next.js with postgres and redis",
+    "I want to create a new app for a client (bakery) - just a marketing site on vercel, set it up like my other client sites",
+    "scaffold a new repo for a CLI tool I want to open source, the usual setup",
+    "spin up a new SaaS product: repo, vercel project, neon db, upstash, staging, the works",
+    "new side project idea - can you set everything up from scratch the way my products are organised?",
+    "create a fresh sveltekit app in my products folder with its own github repo and hosting",
+    "bootstrap a new project like my others but with fastapi instead of next",
+    "set up a new repo + app for 'trailmix', private, needs a database and auth"
+  ],
+  "should_not_trigger": [
+    "standardise this existing repo's scripts and add mise",
+    "my previews use the production database, fix it",
+    "check whether this project still matches my conventions",
+    "create a GitHub repo for this folder I already have and push it",
+    "write my conventions profile from my existing repos",
+    "add a new page to my nextjs app",
+    "organise my code folder into products, clients and oss",
+    "deploy this branch to production"
+  ]
+}
